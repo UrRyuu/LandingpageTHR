@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaUSV - Smart Water Monitoring | USV IoT</title>
+    <meta name="description" content="Monitoring Kualitas Air secara real-time dengan Kapal Tanpa Awak (USV) berbasis IoT. Solusi cerdas untuk tambak, danau, sungai, laut, dan industri.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon-wrapper">
+                    <i class="ph-bold ph-waves color-primary"></i>
+                </div>
+                <span>Aqua<span class="color-primary">USV</span></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#solusi">Solusi</a>
+                <a href="#fitur">Fitur</a>
+                <a href="#cara-kerja">Cara Kerja</a>
+                <a href="#dashboard">Dashboard</a>
+            </div>
+            
+            <a href="#kontak" class="btn btn-primary pulse-btn d-none-mobile">Hubungi Kami</a>
+            
+            <button class="mobile-toggle" id="mobile-toggle">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        
+        <div class="container hero-container relative z-10">
+            <div class="hero-content reveal fade-right">
+                <h1>Smart Water Monitoring dengan <br><span class="highlight-text animate-gradient-text">USV Berbasis IoT</span></h1>
+                <p>Ambil data kualitas air secara otomatis, akurat, dan real-time. Pantau kadar pH, Suhu, Turbidity, dan DO dari mana saja menggunakan <em>Unmanned Surface Vehicle</em>.</p>
+                <div class="hero-cta">
+                    <a href="#kontak" class="btn btn-primary btn-large shadow-glow-hover">Konsultasi Sekarang <i class="ph-bold ph-arrow-right"></i></a>
+                    <a href="#dashboard" class="btn btn-outline btn-large">Lihat Demo <i class="ph ph-play-circle animated-icon"></i></a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item reveal fade-up delay-1">
+                        <div class="stat-icon-wrapper"><i class="ph-fill ph-check-circle"></i></div>
+                        <span>Akurat 99.9%</span>
+                    </div>
+                    <div class="stat-item reveal fade-up delay-2">
+                        <div class="stat-icon-wrapper"><i class="ph-fill ph-clock-countdown"></i></div>
+                        <span>Real-Time Data</span>
+                    </div>
+                    <div class="stat-item reveal fade-up delay-3">
+                        <div class="stat-icon-wrapper"><i class="ph-fill ph-shield-check"></i></div>
+                        <span>Industrial Grade</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual reveal fade-left delay-2">
+                <div class="css-art-container floating-anim">
+                    
+                    <!-- Top badges -->
+                    <div class="art-badge-usv"><i class="ph-fill ph-navigation-arrow"></i> USV-Manta 01</div>
+                    <div class="art-badge-online"><span class="dot-online"></span> Online</div>
+                    
+                    <!-- Floating Cards -->
+                    <div class="art-floating-card card-ph reveal zoom-in delay-4">
+                        <div class="art-icon-circle bg-blue-light"><i class="ph-bold ph-drop color-blue"></i></div>
+                        <div class="art-card-info">
+                            <span class="art-label">PH LEVEL</span>
+                            <div class="art-value">7.2 <span class="badge-normal">Normal</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="art-floating-card card-temp reveal zoom-in delay-5">
+                        <div class="art-icon-circle bg-orange-light"><i class="ph-bold ph-thermometer-hot color-orange"></i></div>
+                        <div class="art-card-info">
+                            <span class="art-label">TEMPERATURE</span>
+                            <div class="art-value">28°C</div>
+                        </div>
+                    </div>
+
+                    <!-- The Boat -->
+                    <div class="art-boat">
+                        <div class="art-antenna"></div>
+                        <div class="art-boat-body">
+                            <div class="art-panel"></div>
+                            <div class="art-panel"></div>
+                        </div>
+                        <div class="art-motor"></div>
+                    </div>
+
+                    <!-- Waves at bottom -->
+                    <svg class="art-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                        <path fill="rgba(20, 184, 166, 0.4)" d="M0,192L48,197.3C96,203,192,213,288,197.3C384,181,480,139,576,144C672,149,768,203,864,208C960,213,1056,171,1152,144C1248,117,1344,107,1392,101.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                        <path fill="rgba(20, 184, 166, 0.2)" d="M0,256L60,245.3C120,235,240,213,360,218.7C480,224,600,256,720,250.7C840,245,960,203,1080,176.3C1200,149,1320,139,1380,133.3L1440,128L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solusi Section -->
+    <section id="solusi" class="section bg-light relative">
+        <div class="container">
+            <div class="section-header text-center reveal fade-up">
+                <span class="section-subtitle">Parameter Sensor</span>
+                <h2>Kualitas Air yang Kami Pantau</h2>
+                <p>Sensor industri kelas tinggi untuk pengiriman data real-time, dikalibrasi presisi untuk memberikan pembacaan akurat di berbagai kondisi perairan.</p>
+            </div>
+            
+            <div class="grid-3 solutions-grid">
+                <div class="card hover-3d reveal fade-up delay-1">
+                    <div class="icon-box bg-teal-light">
+                        <i class="ph ph-flask color-primary"></i>
+                    </div>
+                    <h3>Sensor pH Air</h3>
+                    <p>Memantau tingkat keasaman secara kontinyu untuk memastikan kestabilan habitat perairan dari perubahan kimiawi ekstrem.</p>
+                </div>
+                
+                <div class="card hover-3d reveal fade-up delay-2">
+                    <div class="icon-box bg-teal-light">
+                        <i class="ph ph-waves color-primary"></i>
+                    </div>
+                    <h3>Turbidity Sensor</h3>
+                    <p>Pendeteksi kekeruhan air untuk memonitor partikel tersuspensi yang dapat mengganggu dan menurunkan ekologi laut dan perairan.</p>
+                </div>
+                
+                <div class="card hover-3d reveal fade-up delay-3">
+                    <div class="icon-box bg-teal-light">
+                        <i class="ph ph-thermometer-hot color-primary"></i>
+                    </div>
+                    <h3>Temperature Sensor</h3>
+                    <p>Pengawasan fluktuasi panas harian sehingga mampu mencegah stress genetik yang sering terjadi pada organisme dalam area tambak.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Unggulan -->
+    <section id="fitur" class="section overflow-hidden">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-text reveal fade-right">
+                    <span class="section-subtitle">Teknologi Hardware & Software</span>
+                    <h2>Fitur Utama Platform AquaUSV</h2>
+                    <p>Mengintegrasikan sistem navigasi otonom terdepan dengan analitik Data IoT. Didesain secara spesifik untuk memecahkan masalah industri pengolahan air konvensional.</p>
+                    
+                    <ul class="feature-list mt-4">
+                        <li class="reveal fade-up delay-1">
+                            <div class="feature-icon flex-shrink-0 card-glass-icon"><i class="ph-fill ph-boat"></i></div>
+                            <div class="feature-detail">
+                                <h4>Navigasi Otonom (Auto-Pilot)</h4>
+                                <p>Sistem USV-Manta kami dapat melaju otomatis sesuai dengan koordinat (waypoint) yang telah di plot tanpa kendali remote.</p>
+                            </div>
+                        </li>
+                        <li class="reveal fade-up delay-2">
+                            <div class="feature-icon flex-shrink-0 card-glass-icon"><i class="ph-fill ph-chart-line-up"></i></div>
+                            <div class="feature-detail">
+                                <h4>Pencatatan Sejarah (Data Logging)</h4>
+                                <p>Seluruh sampel kualitas air masuk melalui cloud server yang tervalidasi ke dalam format grafik historis untuk analisis terpusat.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="split-image relative reveal fade-left delay-2">
+                    <div class="bg-shape-gradient animate-pulse-slow"></div>
+                    <div class="card glassmorphism tech-spec-card floating-anim-slow">
+                        <div class="card-header-glow"></div>
+                        <h3 class="flex items-center gap-2"><i class="ph-fill ph-cpu color-primary"></i> Spesifikasi USV</h3>
+                        <ul class="specs-list">
+                            <li><span>Dimensi</span> <strong>1.2m x 0.8m</strong></li>
+                            <li><span>Bobot Kosong</span> <strong>~15 Kg</strong></li>
+                            <li><span>Waktu Auto</span> <strong>Hingga 6 Jam</strong></li>
+                            <li><span>Komunikasi</span> <strong>2.4GHz & 4G/LTE</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cara Kerja -->
+    <section id="cara-kerja" class="section bg-dark text-white pattern-bg relative overflow-hidden">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        
+        <div class="container relative z-10">
+            <div class="section-header text-center reveal fade-up">
+                <span class="section-subtitle-light">Alur Proses Aliran Data</span>
+                <h2 class="text-white">Bagaimana Sistem Ini Bekerja?</h2>
+                <p class="text-gray-300">Dari permukaan air langsung berselancar ke laptop dalam hitungan detik.</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step-card reveal fade-up delay-1">
+                    <div class="step-number">01</div>
+                    <div class="step-icon-bg"><i class="ph ph-map-pin-line"></i></div>
+                    <h4>1. Plot Waypoint</h4>
+                </div>
+                <div class="step-arrow reveal zoom-in delay-2"><i class="ph-bold ph-caret-right"></i></div>
+                
+                <div class="step-card reveal fade-up delay-2">
+                    <div class="step-number">02</div>
+                    <div class="step-icon-bg"><i class="ph ph-boat"></i></div>
+                    <h4>2. Berlayar Mandiri</h4>
+                </div>
+                <div class="step-arrow reveal zoom-in delay-3"><i class="ph-bold ph-caret-right"></i></div>
+                
+                <div class="step-card reveal fade-up delay-3">
+                    <div class="step-number">03</div>
+                    <div class="step-icon-bg"><i class="ph ph-radio-signal"></i></div>
+                    <h4>3. Sampling Sensor</h4>
+                </div>
+                <div class="step-arrow reveal zoom-in delay-4"><i class="ph-bold ph-caret-right"></i></div>
+                
+                <div class="step-card reveal fade-up delay-4">
+                    <div class="step-number">04</div>
+                    <div class="step-icon-bg"><i class="ph ph-wifi-high"></i></div>
+                    <h4>4. Dashboard Live</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section id="dashboard" class="section dash-section relative overflow-hidden">
+        <div class="container relative z-10">
+            <div class="dash-layout">
+                
+                <div class="dash-text reveal fade-right">
+                    <h2 class="script-font dash-title">Smart Web Dashboard</h2>
+                    <p class="dash-desc">Kendali penuh ada di tangan Anda. Platform web kami dirancang khusus untuk menampilkan visualisasi data perairan yang kompleks menjadi informasi yang mudah dicerna.</p>
+                    
+                    <ul class="dash-checklist">
+                        <li><i class="ph ph-check-circle"></i> Grafik Real-time (pH, Turbidity, Suhu)</li>
+                        <li><i class="ph ph-check-circle"></i> Pemantauan Lokasi GPS Kapal (Maps)</li>
+                        <li><i class="ph ph-check-circle"></i> Sistem Peringatan (Alert) Nilai Ambang Batas</li>
+                        <li><i class="ph ph-check-circle"></i> Export Data Historis harian/bulanan</li>
+                    </ul>
+                </div>
+
+                <div class="dash-visual reveal fade-left delay-2">
+                    <div class="css-browser-window floating-anim-slow">
+                        <div class="browser-header">
+                            <div class="window-dots"><span></span><span></span><span></span></div>
+                            <div class="window-url">dashboard.aquausv.id/monitor</div>
+                        </div>
+                        <div class="browser-body">
+                            <!-- Metrics Row -->
+                            <div class="dash-metrics">
+                                <div class="metric-card">
+                                    <div class="metric-label">pH Level</div>
+                                    <div class="metric-val text-blue">7.4 <span class="trend up"><i class="ph-bold ph-arrow-up-right"></i>+0.1</span></div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-label">Turbidity (NTU)</div>
+                                    <div class="metric-val text-yellow">12.5 <span class="trend down"><i class="ph-bold ph-arrow-down-right"></i>-1.2</span></div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-label">Temperature</div>
+                                    <div class="metric-val text-orange">27.8&deg; <span class="trend neutral">Stabil</span></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Charts Row -->
+                            <div class="dash-charts">
+                                <div class="chart-card">
+                                    <div class="chart-label">Turbidity Fluctuation (24h)</div>
+                                    <div class="fake-bar-chart">
+                                        <div class="bar h-20"></div><div class="bar h-30"></div><div class="bar h-25"></div>
+                                        <div class="bar h-40"></div><div class="bar h-35"></div><div class="bar h-55"></div>
+                                        <div class="bar h-50 active-bar"></div>
+                                    </div>
+                                </div>
+                                <div class="chart-card">
+                                    <div class="chart-label">pH Fluctuation (24h)</div>
+                                    <div class="fake-bar-chart">
+                                        <div class="bar h-25"></div><div class="bar h-30"></div><div class="bar h-45"></div>
+                                        <div class="bar h-35"></div><div class="bar h-55"></div><div class="bar h-50 active-bar"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header text-center reveal fade-up">
+                <span class="section-subtitle">Aplikasi di Lapangan</span>
+                <h2>Mendukung Ragam Sektor Industri</h2>
+            </div>
+            
+            <div class="grid-4 use-cases-grid">
+                <div class="use-case-card reveal zoom-in delay-1">
+                    <div class="overlay"></div>
+                    <i class="ph-fill ph-fish-simple"></i>
+                    <h4>Tambak Modern</h4>
+                </div>
+                <div class="use-case-card reveal zoom-in delay-2">
+                    <div class="overlay"></div>
+                    <i class="ph-fill ph-factory"></i>
+                    <h4>Limbah Industri</h4>
+                </div>
+                <div class="use-case-card reveal zoom-in delay-3">
+                    <div class="overlay"></div>
+                    <i class="ph-fill ph-drop-half-bottom"></i>
+                    <h4>Reservoir & Waduk</h4>
+                </div>
+                <div class="use-case-card reveal zoom-in delay-4">
+                    <div class="overlay"></div>
+                    <i class="ph-fill ph-waves"></i>
+                    <h4>Oceanografi</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="kontak" class="cta-section">
+        <div class="cta-background animate-gradient-bg"></div>
+        <div class="container text-center relative z-10 reveal fade-up">
+            <h2 class="text-white cta-title">Bangun Sistem Monitoring Air Mu<br><span class="script-font text-shadow">Berbasis AutopiloT Sekarang!</span></h2>
+            <div class="cta-buttons mt-4">
+                <a href="#" class="btn btn-white btn-large hover-scale">Dapatkan Penawaran Harga <i class="ph-bold ph-receipt"></i></a>
+                <a href="#" class="btn btn-whatsapp btn-large hover-scale shadow-glow-hover-green"><i class="ph-fill ph-whatsapp-logo"></i> Chat WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand reveal fade-up delay-1">
+                <a href="#" class="logo text-white">
+                    <div class="logo-icon-wrapper-light">
+                        <i class="ph-fill ph-waves color-primary-dark"></i>
+                    </div>
+                    <span>Aqua<span class="color-primary-light">USV</span></span>
+                </a>
+                <p class="text-gray-400 mt-2 footer-p">The First-Class Modern Environmental Monitoring. Menciptakan keseimbangan ekosistem dan industri melalui Tech-USV & Data IoT.</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom mt-3">
+            <div class="container flex-footer">
+                <p>&copy; 2026 Hak Cipta AquaUSV Indonesia. Replicated by System.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
